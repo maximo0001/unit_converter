@@ -1,0 +1,39 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.env/
+env/
+.venv/
+
+# Variables de entorno
+.env
+.env.*
+
+# Logs
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs / editores
+.vscode/
+.idea/
+
+# Archivos de testing / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Distribución / builds (por si algún día empaquetás)
+dist/
+build/
+*.egg-info/
+
+# Archivos temporales
+*.tmp
+*.swp
